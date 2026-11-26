@@ -1,0 +1,9 @@
+{
+  "name": "jarvis-pc-assistant",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local PC assistant with SQLite memory, retrieval, ML analytics and controlled desktop tools",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": { "start": "node server.js", "test": "node --test", "check": "node --check server.js && node --check public/app.js" }
+}
